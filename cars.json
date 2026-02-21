@@ -1,0 +1,83 @@
+
+[
+    {
+        "cars_id": 1,
+        "name": "BMW",
+        "model": "F30",
+        "color": "black",
+        "engine": 4.4,
+        "number": "А666АА124"
+    },
+    {
+        "cars_id": 2,
+        "name": "Mercedes-Benz",
+        "model": "C-Class",
+        "color": "black",
+        "engine": 2.0,
+        "number": "В123ВС777"
+    },
+    {
+        "cars_id": 3,
+        "name": "Audi",
+        "model": "A6",
+        "color": "Серый",
+        "engine": 3.0,
+        "number": "Е555КХ178"
+    },
+    {
+        "cars_id": 4,
+        "name": "Toyota",
+        "model": "Camry",
+        "color": "black",
+        "engine": 2.5,
+        "number": "М234АВ123"
+    },
+    {
+        "cars_id": 5,
+        "name": "Hyundai",
+        "model": "Solaris",
+        "color": "Синий",
+        "engine": 1.6,
+        "number": "О777ОО777"
+    },
+    {
+        "cars_id": 6,
+        "name": "Kia",
+        "model": "Sportage",
+        "color": "black",
+        "engine": 2.4,
+        "number": "С321СА159"
+    },
+    {
+        "cars_id": 7,
+        "name": "Lada",
+        "model": "Vesta",
+        "color": "Оранжевый",
+        "engine": 1.8,
+        "number": "Х666ХХ666"
+    },
+    {
+        "cars_id": 8,
+        "name": "Volkswagen",
+        "model": "Tiguan",
+        "color": "black",
+        "engine": 2.0,
+        "number": "У987УЕ753"
+    },
+    {
+        "cars_id": 9,
+        "name": "Skoda",
+        "model": "Octavia",
+        "color": "Белый",
+        "engine": 1.4,
+        "number": "Т159ТР246"
+    },
+    {
+        "cars_id": 10,
+        "name": "Ford",
+        "model": "Focus",
+        "color": "Серый",
+        "engine": 2.0,
+        "number": "Р555РА357"
+    }
+]
